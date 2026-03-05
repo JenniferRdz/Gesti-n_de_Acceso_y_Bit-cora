@@ -1,0 +1,13 @@
+# Dependencias y archivos del sistema
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos de log
+*.log
